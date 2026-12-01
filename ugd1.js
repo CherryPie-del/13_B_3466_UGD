@@ -59,7 +59,6 @@ class LayananLaporan {
 console.log("=== GRADE REPORT STORAGE SERVICE ===");
 let layanan;
 
-// Uji 1
 try {
   layanan = new LayananLaporan(new SimpanLokal("Lokal_3301"));
   layanan.buatLaporan("230711001", 85);
